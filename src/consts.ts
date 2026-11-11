@@ -12,7 +12,7 @@ export const CONTACT = {
   ],
   emails: [
     'jorge.armando.ramirez.diaz@uaq.edu.mx',
-    'jorge.ramirez@cinvestav.mx',
+    'jorge_ramirez@comunidad.unam.mx',
   ],
 };
 
